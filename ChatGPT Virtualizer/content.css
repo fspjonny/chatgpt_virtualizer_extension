@@ -1,0 +1,26 @@
+.gptv-cv-root {
+  content-visibility: auto !important;
+  contain: layout style paint !important;
+  contain-intrinsic-size: auto 600px !important;
+}
+
+.gptv-cv-code {
+  content-visibility: auto !important;
+  contain: layout style paint !important;
+  contain-intrinsic-size: auto 320px !important;
+}
+
+.gptv-badge {
+  position: fixed;
+  right: 14px;
+  bottom: 14px;
+  z-index: 2147483647;
+  background: rgba(20, 20, 20, 0.92);
+  color: #ffffff;
+  font: 12px/1.4 Arial, sans-serif;
+  padding: 8px 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+  backdrop-filter: blur(4px);
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+  <meta name="author" content="[Fábio S. Pedro]">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChatGPT DOM Virtualizer</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>GPT Virtualizer</h1>
+
+    <label class="row checkbox">
+      <input type="checkbox" id="enabled" />
+      <span>Ativar modo leve</span>
+    </label>
+
+    <label class="row checkbox">
+      <input type="checkbox" id="applyToMessageRoots" />
+      <span>Aplicar nas mensagens</span>
+    </label>
+
+    <label class="row checkbox">
+      <input type="checkbox" id="applyToCodeBlocks" />
+      <span>Aplicar em markdown/código pesado</span>
+    </label>
+
+    <label class="row checkbox">
+      <input type="checkbox" id="debug" />
+      <span>Logs no console</span>
+    </label>
+
+    <div class="actions">
+      <button id="saveBtn">Salvar e aplicar</button>
+      <button id="refreshBtn" class="secondary">Aplicar agora</button>
+      <button id="restoreBtn" class="secondary">Restaurar tudo</button>
+    </div>
+
+    <pre id="status">Carregando status...</pre>
+    
+    <p id="autor">Fábio S. Pedro</p>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
